@@ -238,8 +238,8 @@
     },
     {
       "label": "Мийка двигуна",
-      "before_img": "images/before-after/vn-engine/before.webp",
-      "after_img": "images/before-after/vn-engine/after.webp",
+      "before_img": "images/before-after/vn-engine-v2/before.webp",
+      "after_img": "images/before-after/vn-engine-v2/after.webp",
       "before": "Пил і бруд на двигуні та в моторному відсіку.",
       "after": "Чистий двигун і охайний вигляд під капотом.",
       "kind": "engine",
